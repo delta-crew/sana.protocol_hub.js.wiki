@@ -42,3 +42,9 @@ Change the DATABASES value in the `settings.py` file to look like
         },
     }
 ```
+
+Setup the app
+```
+manage.py syncdb
+...
+```
