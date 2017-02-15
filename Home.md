@@ -27,7 +27,7 @@ cd sana.mds
 mkdir -p cache/static
 mkdir -p cache/media
 
-ln -s src/manage.py src/ src/mds
+ln -s src/manage.py src/mds/
 ```
 
 Change the DATABASES value in the `settings.py` file to look like
@@ -45,7 +45,7 @@ Change the DATABASES value in the `settings.py` file to look like
 
 Setup the app
 ```
-cd src
+cd src/mds
 ./manage.py syncdb
 ./manage.py runserver
 ```
